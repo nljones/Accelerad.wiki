@@ -28,9 +28,9 @@ DGP is calculated from a brightness term using vertical eye illuminance and a co
 
 The imageless method modifies DGP by replacing the illuminance and luminance terms of the DGP equation with daylight coefficient-based calculations:
 
-<img alt="Vertical eye illuminance substitution" src="wiki/images/Ev_eq.png" width="133"><br/>
+<img alt="Vertical eye illuminance substitution" src="images/Ev_eq.png" width="133"><br/>
 
-<img alt="Source luminance substitution" src="wiki/images/Ls_eq.png" width="145">
+<img alt="Source luminance substitution" src="images/Ls_eq.png" width="145">
  
 * _D<sub>total</sub>_ = daylight coefficient vector for all sky patches
 * _S_ = point in time sky luminance vector of all sky patches
@@ -72,7 +72,7 @@ Extension | Description
 # Tutorial 1: Calculating point-in-time DGP in a computer lab
 In this tutorial, we will generate a vector of DGP values for a set of views in a space at a single point in time. The views have been selected to face each screen in a hypothetical computer lab. This set of views is appropriate when the positions of occupants performing glare-sensitive tasks are known.
 
-<img alt="View points and directions" src="wiki/images/screenviews.png" width="470">
+<img alt="View points and directions" src="images/screenviews.png" width="470">
 
 For this tutorial, you can [download](https://github.com/nljones/Accelerad/wiki/tutorials/imageless_glare.zip) the following files:
 
