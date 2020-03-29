@@ -18,7 +18,7 @@ This document assumes some familiarity with the basics of Radiance multi-phase m
 ## Method Overview
 DGP is calculated from a brightness term using vertical eye illuminance and a contrast term that is a weighted sum of glare source luminances:
 
-<img alt="DGP equation" src="https://github.com/nljones/Accelerad/wiki/images/dgp_eq.png" width="508">
+<img alt="DGP equation" src="//github.com/nljones/Accelerad/wiki/images/dgp_eq.png" width="508">
 
 * _E<sub>v</sub>_ = Vertical eye illuminance
 * _L<sub>s</sub>_ = Luminance of glare
@@ -28,9 +28,9 @@ DGP is calculated from a brightness term using vertical eye illuminance and a co
 
 The imageless method modifies DGP by replacing the illuminance and luminance terms of the DGP equation with daylight coefficient-based calculations:
 
-<img alt="Vertical eye illuminance substitution" src="https://github.com/nljones/Accelerad/wiki/images/Ev_eq.png" width="133"><br/>
+<img alt="Vertical eye illuminance substitution" src="//github.com/nljones/Accelerad/wiki/images/Ev_eq.png" width="133"><br/>
 
-<img alt="Source luminance substitution" src="https://github.com/nljones/Accelerad/wiki/images/Ls_eq.png" width="145">
+<img alt="Source luminance substitution" src="//github.com/nljones/Accelerad/wiki/images/Ls_eq.png" width="145">
  
 * _D<sub>total</sub>_ = daylight coefficient vector for all sky patches
 * _S_ = point in time sky luminance vector of all sky patches
@@ -72,7 +72,7 @@ Extension | Description
 # Tutorial 1: Calculating point-in-time DGP in a computer lab
 In this tutorial, we will generate a vector of DGP values for a set of views in a space at a single point in time. The views have been selected to face each screen in a hypothetical computer lab. This set of views is appropriate when the positions of occupants performing glare-sensitive tasks are known.
 
-<img alt="View points and directions" src="https://github.com/nljones/Accelerad/wiki/images/screenviews.png" width="470">
+<img alt="View points and directions" src="//github.com/nljones/Accelerad/wiki/images/screenviews.png" width="470">
 
 For this tutorial, you can [download](https://github.com/nljones/Accelerad/wiki/tutorials/imageless_glare.zip) the following files:
 
@@ -122,7 +122,7 @@ The output file _screenviews.dgp_ contains a list of 32 DGP values corresponding
 # Tutorial 2: Calculating annual DGP and sGA
 In this tutorial, we’ll perform an annual climate-based glare calculation in the same computer lab. We’ll also consider multiple view directions and a uniform grid of viewing locations. This set of views is appropriate for early stage planning when occupant locations are not yet known. Note that these two modifications could also be done independently. It is not necessary to consider multiple view directions in order to obtain annual glare metrics.
 
-<img alt="View points and directions" src="https://github.com/nljones/Accelerad/wiki/images/uniformgridviews.png" width="470">
+<img alt="View points and directions" src="//github.com/nljones/Accelerad/wiki/images/uniformgridviews.png" width="470">
 
 For this tutorial, you can [download](https://github.com/nljones/Accelerad/wiki/tutorials/imageless_glare.zip) the following files:
 
